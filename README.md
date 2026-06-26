@@ -32,5 +32,4 @@ An interactive Power BI dashboard built to analyze PhonePe transaction data. It 
 ## Dataset
 PhonePe transaction dataset (sample).
 
-## Author
-Your Name
+
